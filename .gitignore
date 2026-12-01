@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Xcode / SPM user data
+.swiftpm/xcode/
+*.xcuserstate
+# SPM build output
+.build/

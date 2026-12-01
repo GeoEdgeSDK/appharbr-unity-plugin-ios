@@ -1,0 +1,16 @@
+{
+  "object": {
+    "pins": [
+      {
+        "package": "AppHarbrSDK",
+        "repositoryURL": "https://github.com/GeoEdgeSDK/AppHarbrSDK.git",
+        "state": {
+          "branch": null,
+          "revision": "b4dcf5d8a4b44d5e3a7b178ef1ff237814d30f6d",
+          "version": "1.39.0"
+        }
+      }
+    ]
+  },
+  "version": 1
+}
